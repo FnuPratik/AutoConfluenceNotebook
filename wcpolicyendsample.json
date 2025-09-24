@@ -1,0 +1,300 @@
+{
+    "metadata": {
+      "version": { "oldValue": null, "newValue": "1.0" },
+      "sourceSystem": { "oldValue": null, "newValue": "PolicySuiteX" },
+      "generatedAtUtc": { "oldValue": null, "newValue": "2026-02-25T16:05:00Z" },
+      "currency": { "oldValue": null, "newValue": "USD" }
+    },
+    "policy": {
+      "policyNumber": { "oldValue": null, "newValue": "WC-EX-2025-000123" },
+      "carrier": {
+        "name": { "oldValue": null, "newValue": "Example Mutual" },
+        "naic": { "oldValue": null, "newValue": "99999" }
+      },
+      "lineOfBusiness": { "oldValue": null, "newValue": "WorkersCompensation" },
+      "status": { "oldValue": null, "newValue": "Active" },
+      "effectiveDate": { "oldValue": null, "newValue": "2025-10-01" },
+      "expirationDate": { "oldValue": null, "newValue": "2026-10-01" },
+      "termType": { "oldValue": null, "newValue": "Annual" },
+      "governingLawState": { "oldValue": null, "newValue": "PA" },
+      "ncciRiskId": { "oldValue": null, "newValue": "NCCI-9876543" },
+      "experienceMod": {
+        "modValue": { "oldValue": null, "newValue": 0.92 },
+        "effectiveDate": { "oldValue": null, "newValue": "2025-10-01" },
+        "ratingOrg": { "oldValue": null, "newValue": "NCCI" }
+      },
+      "scheduleRating": {
+        "overallAdjustmentPct": { "oldValue": -0.05, "newValue": -0.04 },
+        "factors": [
+          {
+            "code": { "oldValue": null, "newValue": "MGMT" },
+            "description": { "oldValue": null, "newValue": "Management Safety Program" },
+            "percent": { "oldValue": null, "newValue": -0.03 }
+          },
+          {
+            "code": { "oldValue": null, "newValue": "PREM" },
+            "description": { "oldValue": null, "newValue": "Premises Condition" },
+            "percent": { "oldValue": null, "newValue": -0.01 }
+          }
+        ]
+      },
+      "limits": {
+        "bodilyInjuryByAccidentEachAccident": { "oldValue": null, "newValue": 1000000 },
+        "bodilyInjuryByDiseasePolicyLimit": { "oldValue": null, "newValue": 1000000 },
+        "bodilyInjuryByDiseaseEachEmployee": { "oldValue": null, "newValue": 1000000 }
+      },
+      "deductible": {
+        "type": { "oldValue": null, "newValue": "PerClaim" },
+        "amount": { "oldValue": null, "newValue": 1000 },
+        "appliesTo": { "oldValue": null, "newValue": ["Indemnity", "Medical"] }
+      },
+      "waiversOfSubrogation": [
+        {
+          "type": { "oldValue": null, "newValue": "Blanket" },
+          "appliesToAllStates": { "oldValue": null, "newValue": true }
+        }
+      ],
+      "jurisdictions": [
+        {
+          "state": { "oldValue": null, "newValue": "PA" },
+          "coverage_partOne": { "oldValue": null, "newValue": true },
+          "coverage_partTwo": { "oldValue": null, "newValue": true },
+          "workplaceSafetyCreditPct": { "oldValue": null, "newValue": 0.0 }
+        },
+        {
+          "state": { "oldValue": null, "newValue": "NJ" },
+          "coverage_partOne": { "oldValue": null, "newValue": true },
+          "coverage_partTwo": { "oldValue": null, "newValue": true },
+          "workplaceSafetyCreditPct": { "oldValue": null, "newValue": 0.0 }
+        }
+      ]
+    },
+    "insured": {
+      "legalName": { "oldValue": null, "newValue": "Orion Manufacturing LLC" },
+      "dba": { "oldValue": null, "newValue": "Orion Metals" },
+      "entityType": { "oldValue": null, "newValue": "LLC" },
+      "fein": { "oldValue": null, "newValue": "12-3456789" },
+      "industryCode": {
+        "system": { "oldValue": null, "newValue": "NAICS" },
+        "code": { "oldValue": null, "newValue": "332710" },
+        "description": { "oldValue": null, "newValue": "Machine Shops" }
+      },
+      "contacts": {
+        "primary_name": { "oldValue": null, "newValue": "Priya Sharma" },
+        "primary_title": { "oldValue": null, "newValue": "HR Manager" },
+        "primary_email": { "oldValue": null, "newValue": "priya.sharma@orionmetals.com" },
+        "primary_phone": { "oldValue": null, "newValue": "+1-215-555-0100" },
+        "billing_name": { "oldValue": null, "newValue": "Jason Lee" },
+        "billing_email": { "oldValue": null, "newValue": "billing@orionmetals.com" }
+      },
+      "mailingAddress": {
+        "line1": { "oldValue": null, "newValue": "1200 Foundry Way" },
+        "city": { "oldValue": null, "newValue": "Philadelphia" },
+        "state": { "oldValue": null, "newValue": "PA" },
+        "postalCode": { "oldValue": null, "newValue": "19103" },
+        "country": { "oldValue": null, "newValue": "US" }
+      }
+    },
+    "producer": {
+      "agency": {
+        "name": { "oldValue": null, "newValue": "NorthBridge Insurance Services" },
+        "agencyCode": { "oldValue": null, "newValue": "NB-7789" },
+        "taxId": { "oldValue": null, "newValue": "98-7654321" },
+        "address_line1": { "oldValue": null, "newValue": "45 Market St" },
+        "address_city": { "oldValue": null, "newValue": "Newark" },
+        "address_state": { "oldValue": null, "newValue": "NJ" },
+        "address_postalCode": { "oldValue": null, "newValue": "07102" },
+        "address_country": { "oldValue": null, "newValue": "US" }
+      },
+      "producerOfRecord": {
+        "name": { "oldValue": null, "newValue": "Alicia Gomez" },
+        "npn": { "oldValue": null, "newValue": "13456789" },
+        "license_state": { "oldValue": null, "newValue": "NJ" },
+        "license_number": { "oldValue": null, "newValue": "NJ-PRD-55621" },
+        "license_expiresOn": { "oldValue": null, "newValue": "2027-06-30" },
+        "email": { "oldValue": null, "newValue": "alicia.gomez@northbridge.com" },
+        "phone": { "oldValue": null, "newValue": "+1-973-555-2211" }
+      },
+      "servicingTeam": [
+        {
+          "role": { "oldValue": null, "newValue": "CSR" },
+          "name": { "oldValue": null, "newValue": "Leo Park" },
+          "email": { "oldValue": null, "newValue": "leo.park@northbridge.com" }
+        }
+      ]
+    },
+    "commissionPlan": {
+      "planId": { "oldValue": null, "newValue": "COMM-WC-TIER-2025" },
+      "description": { "oldValue": null, "newValue": "Tiered new/renewal commission" },
+      "basis": { "oldValue": null, "newValue": "WrittenPremium" },
+      "tiers": [
+        {
+          "name": { "oldValue": null, "newValue": "New Business" },
+          "ratePct": { "oldValue": null, "newValue": 0.12 },
+          "appliesTo": { "oldValue": null, "newValue": ["NB"] }
+        },
+        {
+          "name": { "oldValue": null, "newValue": "Renewal" },
+          "ratePct": { "oldValue": null, "newValue": 0.08 },
+          "appliesTo": { "oldValue": null, "newValue": ["REN"] }
+        },
+        {
+          "name": { "oldValue": null, "newValue": "Endorsement Delta" },
+          "ratePct": { "oldValue": null, "newValue": 0.08 },
+          "appliesTo": { "oldValue": null, "newValue": ["END"] }
+        },
+        {
+          "name": { "oldValue": null, "newValue": "Audit Delta" },
+          "ratePct": { "oldValue": null, "newValue": 0.08 },
+          "appliesTo": { "oldValue": null, "newValue": ["AUD"] }
+        }
+      ],
+      "split": [
+        { "party": { "oldValue": null, "newValue": "Agency" }, "percent": { "oldValue": null, "newValue": 0.7 } },
+        { "party": { "oldValue": null, "newValue": "Producer" }, "percent": { "oldValue": null, "newValue": 0.3 } }
+      ]
+    },
+    "locations": [
+      {
+        "locationId": { "oldValue": null, "newValue": "LOC-001" },
+        "address_line1": { "oldValue": null, "newValue": "1200 Foundry Way" },
+        "address_city": { "oldValue": null, "newValue": "Philadelphia" },
+        "address_state": { "oldValue": null, "newValue": "PA" },
+        "address_postalCode": { "oldValue": null, "newValue": "19103" },
+        "address_country": { "oldValue": null, "newValue": "US" },
+        "governingState": { "oldValue": null, "newValue": "PA" },
+        "operationsDescription": { "oldValue": null, "newValue": "Metal fabrication and machining" },
+        "classCodes": [
+          {
+            "classCode": { "oldValue": null, "newValue": "3632" },
+            "bureau": { "oldValue": null, "newValue": "NCCI" },
+            "description": { "oldValue": null, "newValue": "Machine Shop NOC" },
+            "statCode": { "oldValue": null, "newValue": "3632" },
+            "exposureBasis": { "oldValue": null, "newValue": "Payroll" },
+            "annualPayroll": { "oldValue": 612160.0, "newValue": 660000.0 },
+            "numEmployees": { "oldValue": null, "newValue": 36 },
+            "ratePer100": { "oldValue": null, "newValue": 3.25 },
+            "lossCost": { "oldValue": null, "newValue": 2.10 },
+            "lcm": { "oldValue": null, "newValue": 1.35 },
+            "effectiveRatePer100": { "oldValue": null, "newValue": 2.835 },
+            "state": { "oldValue": null, "newValue": "PA" },
+            "experienceModApplies": { "oldValue": null, "newValue": true }
+          },
+          {
+            "classCode": { "oldValue": null, "newValue": "8810" },
+            "bureau": { "oldValue": null, "newValue": "NCCI" },
+            "description": { "oldValue": null, "newValue": "Clerical Office Employees NOC" },
+            "statCode": { "oldValue": null, "newValue": "8810" },
+            "exposureBasis": { "oldValue": null, "newValue": "Payroll" },
+            "annualPayroll": { "oldValue": null, "newValue": 182000.0 },
+            "numEmployees": { "oldValue": 10, "newValue": 11 },
+            "ratePer100": { "oldValue": null, "newValue": 0.25 },
+            "lossCost": { "oldValue": null, "newValue": 0.16 },
+            "lcm": { "oldValue": null, "newValue": 1.20 },
+            "effectiveRatePer100": { "oldValue": null, "newValue": 0.192 },
+            "state": { "oldValue": null, "newValue": "PA" },
+            "experienceModApplies": { "oldValue": null, "newValue": true }
+          }
+        ]
+      },
+      {
+        "locationId": { "oldValue": null, "newValue": "LOC-002" },
+        "address_line1": { "oldValue": null, "newValue": "200 Ironworks Ave" },
+        "address_city": { "oldValue": null, "newValue": "Newark" },
+        "address_state": { "oldValue": null, "newValue": "NJ" },
+        "address_postalCode": { "oldValue": null, "newValue": "07102" },
+        "address_country": { "oldValue": null, "newValue": "US" },
+        "governingState": { "oldValue": null, "newValue": "NJ" },
+        "operationsDescription": { "oldValue": null, "newValue": "Distribution and light assembly" },
+        "classCodes": [
+          {
+            "classCode": { "oldValue": null, "newValue": "8018" },
+            "bureau": { "oldValue": null, "newValue": "NCCI" },
+            "description": { "oldValue": null, "newValue": "Store - Wholesale NOC" },
+            "statCode": { "oldValue": null, "newValue": "8018" },
+            "exposureBasis": { "oldValue": null, "newValue": "Payroll" },
+            "annualPayroll": { "oldValue": 240000.0, "newValue": 270000.0 },
+            "numEmployees": { "oldValue": null, "newValue": 17 },
+            "ratePer100": { "oldValue": null, "newValue": 1.10 },
+            "lossCost": { "oldValue": null, "newValue": 0.78 },
+            "lcm": { "oldValue": null, "newValue": 1.25 },
+            "effectiveRatePer100": { "oldValue": null, "newValue": 0.975 },
+            "state": { "oldValue": null, "newValue": "NJ" },
+            "experienceModApplies": { "oldValue": null, "newValue": true }
+          }
+        ]
+      }
+    ],
+    "premium": {
+      "base_writtenPremium": { "oldValue": null, "newValue": 0.0 },
+      "base_annualPremium": { "oldValue": null, "newValue": 0.0 },
+      "components_manualPremium": { "oldValue": null, "newValue": 0.0 },
+      "components_experienceRatingAdj": { "oldValue": null, "newValue": 0.0 },
+      "components_scheduleRatingAdj": { "oldValue": null, "newValue": 0.0 },
+      "components_stateAssessments_PA": { "oldValue": null, "newValue": 125.0 },
+      "components_stateAssessments_NJ": { "oldValue": null, "newValue": 95.0 },
+      "components_expenseConstant": { "oldValue": null, "newValue": 180.0 },
+      "components_terrorismPremium": { "oldValue": null, "newValue": 95.0 },
+      "components_catastrophePremium": { "oldValue": null, "newValue": 60.0 },
+      "tax_PA_PremiumTax_ratePct": { "oldValue": null, "newValue": 0.02 },
+      "tax_PA_PremiumTax_amount": { "oldValue": null, "newValue": 0.0 },
+      "tax_NJ_PremiumTax_ratePct": { "oldValue": null, "newValue": 0.025 },
+      "tax_NJ_PremiumTax_amount": { "oldValue": null, "newValue": 0.0 },
+      "final_writtenPremium": { "oldValue": null, "newValue": 0.0 },
+      "final_annualPremium": { "oldValue": null, "newValue": 0.0 }
+    },
+    "transactions": [
+      {
+        "transactionId": { "oldValue": null, "newValue": "TXN-0005" },
+        "type": { "oldValue": null, "newValue": "END" },
+        "effectiveDate": { "oldValue": null, "newValue": "2026-03-01" },
+        "entryDate": { "oldValue": null, "newValue": "2026-02-25" },
+        "description": { "oldValue": null, "newValue": "Increase payroll for PA 3632, add one clerical employee, increase NJ 8018 payroll" },
+  
+        "locations_LOC001_class_3632_annualPayroll": { "oldValue": 612160.0, "newValue": 660000.0 },
+        "locations_LOC001_class_3632_numEmployees": { "oldValue": 34, "newValue": 36 },
+  
+        "locations_LOC001_class_8810_numEmployees": { "oldValue": 10, "newValue": 11 },
+        "locations_LOC001_class_8810_annualPayroll": { "oldValue": 180000.0, "newValue": 182000.0 },
+  
+        "locations_LOC002_class_8018_annualPayroll": { "oldValue": 240000.0, "newValue": 270000.0 },
+        "locations_LOC002_class_8018_numEmployees": { "oldValue": 15, "newValue": 17 },
+  
+        "scheduleRating_overallAdjustmentPct": { "oldValue": -0.05, "newValue": -0.04 },
+  
+        "delta_manualPremium": { "oldValue": null, "newValue": 2125.0 },
+        "delta_experienceRatingAdj": { "oldValue": null, "newValue": -195.0 },
+        "delta_scheduleRatingAdj": { "oldValue": null, "newValue": 215.0 },
+        "delta_taxesAndSurcharges": { "oldValue": null, "newValue": 56.40 },
+        "delta_writtenPremium": { "oldValue": null, "newValue": 2201.40 },
+        "delta_annualPremium": { "oldValue": null, "newValue": 2201.40 },
+  
+        "commission_basis": { "oldValue": null, "newValue": "delta" },
+        "commission_ratePct": { "oldValue": null, "newValue": 0.08 },
+        "commission_amount": { "oldValue": null, "newValue": 176.11 },
+        "commission_split_agency": { "oldValue": null, "newValue": 123.28 },
+        "commission_split_producer": { "oldValue": null, "newValue": 52.83 }
+      }
+    ],
+    "billing": {
+      "plan": { "oldValue": null, "newValue": "Monthly" },
+      "downPayment": { "oldValue": null, "newValue": 2036.01 },
+      "installments": { "oldValue": null, "newValue": 10 },
+      "paymentMethod": { "oldValue": null, "newValue": "ACH" },
+      "account_nameOnAccount": { "oldValue": null, "newValue": "Orion Manufacturing LLC" },
+      "account_maskedAccount": { "oldValue": null, "newValue": "****4321" },
+      "account_bankRouting": { "oldValue": null, "newValue": "*****789" }
+    },
+    "documents": [
+      {
+        "type": { "oldValue": null, "newValue": "EndorsementSchedule" },
+        "docId": { "oldValue": null, "newValue": "DOC-2001" },
+        "uri": { "oldValue": null, "newValue": "s3://demo-bucket/policy/2001.pdf" }
+      }
+    ],
+    "custom": {
+      "tags": { "oldValue": null, "newValue": ["WC", "Manufacturing", "MidMarket"] },
+      "notes": { "oldValue": null, "newValue": "Sample endorsement JSON; values are illustrative." }
+    }
+  }
+  

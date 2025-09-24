@@ -1,0 +1,2 @@
+legalName,dba,entityType,fein,industrySystem,industryCode,industryDesc,primaryName,primaryTitle,primaryEmail,primaryPhone,billingName,billingEmail,mail_line1,mail_city,mail_state,mail_postalCode,mail_country
+Orion Manufacturing LLC,Orion Metals,LLC,12-3456789,NAICS,332710,Machine Shops,Priya Sharma,HR Manager,priya.sharma@orionmetals.com,+1-215-555-0100,Jason Lee,billing@orionmetals.com,1200 Foundry Way,Philadelphia,PA,19103,US

@@ -1,0 +1,2 @@
+policyNumber,carrierName,carrierNaic,lineOfBusiness,status,effectiveDate,expirationDate,termType,governingLawState,ncciRiskId,experienceMod,expModEffDate,ratingOrg,scheduleOverallAdjPct,limit_BI_AccEachAcc,limit_BI_DiseasePolicy,limit_BI_DiseaseEachEmp
+WC-EX-2025-000123,Example Mutual,99999,WorkersCompensation,Active,2025-10-01,2026-10-01,Annual,PA,NCCI-9876543,0.92,2025-10-01,NCCI,-0.05,1000000,1000000,1000000
